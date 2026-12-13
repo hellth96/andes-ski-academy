@@ -236,7 +236,7 @@ p {
   align-items: center;
   color: white;
   background:
-    url("assets/hero.jpg") center 45% / cover no-repeat,
+    url("assets/hero.png") center 45% / cover no-repeat,
     var(--navy-dark);
 }
 
