@@ -18,6 +18,7 @@ const translations = {
     heroText: "A different approach to ski development. Build your technique, expand your abilities and become a more versatile skier.",
     heroButton: "Explore Programs",
     heroSecondary: "Discover the Academy",
+    heroGuide: "Get the Free Guide",
     heroLocation: "BASED IN THE ANDES · CHILE",
     heroDiscipline: "TECHNIQUE / FREERIDE / MOUNTAIN",
 
@@ -111,6 +112,7 @@ const translations = {
     contactTitle: "Ready to develop your skiing?",
     contactText: "Tell us about your experience, your goals and what you would like to improve. Let's find the right program for you.",
     contactButton: "Get in touch",
+    contactGuide: "Get Your Free Guide",
 
     footerText: "Develop your skiing. Explore your mountain."
   },
@@ -129,6 +131,7 @@ const translations = {
     heroText: "Una forma diferente de desarrollar tu esquí. Mejora tu técnica, amplía tus habilidades y conviértete en un esquiador más versátil.",
     heroButton: "Ver programas",
     heroSecondary: "Conoce la academia",
+    heroGuide: "Descargar Guía Gratuita",
     heroLocation: "BASE EN LOS ANDES · CHILE",
     heroDiscipline: "TÉCNICA / FREERIDE / MONTAÑA",
 
@@ -223,6 +226,7 @@ const translations = {
     contactTitle: "¿Listo para desarrollar tu esquí?",
     contactText: "Cuéntanos sobre tu experiencia, tus objetivos y lo que te gustaría mejorar. Encontraremos el programa adecuado para ti.",
     contactButton: "Contáctanos",
+    contactGuide: "Recibe la Guía Gratuita",
 
     footerText: "Desarrolla tu esquí. Explora la montaña."
   }
