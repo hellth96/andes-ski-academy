@@ -164,7 +164,7 @@ const translations = {
     programsText: "Grupos reducidos. Entrenamiento personalizado. Progresión real. Una experiencia diseñada en función de tus objetivos.",
 
     program1Tag: "ESQUIADORES INTERMEDIOS",
-    program1Title: "Technical Progression Camp",
+    program1Title: "Camp de Progresión Técnica",
     program1Text: "Construye una base técnica más sólida, mejora la mecánica de tus giros y desarrolla mayor control, confianza y eficiencia sobre los esquís.",
     program1Format: "2 DÍAS · 6 HORAS",
     programGroup: "GRUPOS REDUCIDOS · MÁX. 4",
@@ -179,7 +179,7 @@ const translations = {
     program1Goal: "Construir una base técnica más sólida, mejorar tu control y comprender cómo seguir progresando.",
 
     program2Tag: "ESQUIADORES AVANZADOS",
-    program2Title: "Advanced & Freeride Camp",
+    program2Title: "Avanzado & Freeride Camp",
     program2Text: "Lleva tu esquí más allá de las pistas preparadas. Perfecciona tu técnica, adáptate a la nieve variable y desarrolla tu capacidad para desenvolverte en terrenos más exigentes.",
     program2Format: "2 DÍAS · 6 HORAS",
     program2Level: "Esquiadores avanzados con dominio de pistas rojas y negras y experiencia en nieve variable.",
