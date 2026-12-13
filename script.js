@@ -37,7 +37,7 @@ const translations = {
 
     pillar1Title: "Ski Technique",
     pillar1Text: "Improve balance, pressure control, turn design, carving and overall skiing efficiency.",
-    pillar2Title: "Freeride & Terrain",
+    pillar2Title: "Freeride & All Terrain",
     pillar2Text: "Develop your ability to adapt to variable snow, explore terrain and make better line choices.",
     pillar3Title: "Mountain Skills",
     pillar3Text: "Build mountain awareness, terrain understanding, planning and responsible decision-making.",
@@ -148,7 +148,7 @@ const translations = {
 
     pillar1Title: "Técnica de esquí",
     pillar1Text: "Mejora tu equilibrio, control de presiones, diseño de giros, carving y eficiencia general sobre los esquís.",
-    pillar2Title: "Freeride y terreno",
+    pillar2Title: "Freeride y Fuera de pista",
     pillar2Text: "Desarrolla tu capacidad para adaptarte a la nieve variable, explorar el terreno y elegir mejores líneas.",
     pillar3Title: "Habilidades de montaña",
     pillar3Text: "Desarrolla conciencia de montaña, comprensión del terreno, planificación y toma de decisiones responsables.",
