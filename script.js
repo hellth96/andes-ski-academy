@@ -179,7 +179,7 @@ const translations = {
     program1Goal: "Construir una base técnica más sólida, mejorar tu control y comprender cómo seguir progresando.",
 
     program2Tag: "ESQUIADORES AVANZADOS",
-    program2Title: "Avanzado & Freeride Camp",
+    program2Title: "CampAvanzado & Freeride",
     program2Text: "Lleva tu esquí más allá de las pistas preparadas. Perfecciona tu técnica, adáptate a la nieve variable y desarrolla tu capacidad para desenvolverte en terrenos más exigentes.",
     program2Format: "2 DÍAS · 6 HORAS",
     program2Level: "Esquiadores avanzados con dominio de pistas rojas y negras y experiencia en nieve variable.",
